@@ -1,0 +1,37 @@
+:root {
+  --colorNo1: #00b289;
+  --colorNo2: #4c4d5f;
+  --colorNo3: #f8db62;
+  --colorNo4: #fff;
+  --colorNo5: #03906f;
+}
+nav {
+  box-shadow: 0px 0px 10px rgba(50, 50, 50, 0.1);
+}
+.navbar {
+  z-index: 100;
+  background-color: var(--colorNo4);
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.logInBtn {
+  color: var(--colorNo1) !important;
+  border: 1px solid var(--colorNo1);
+}
+.logInBtn:hover {
+  background-color: var(--colorNo5);
+  color: var(--colorNo4) !important;
+}
+.freeBtn {
+  color: var(--colorNo4);
+  background-color: var(--colorNo1);
+}
+.freeBtn:hover {
+  background-color: var(--colorNo5);
+  color: var(--colorNo4);
+}
+.stiky-header {
+  position: sticky;
+  top: 5px;
+}

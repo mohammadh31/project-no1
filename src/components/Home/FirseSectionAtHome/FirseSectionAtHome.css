@@ -1,0 +1,12 @@
+.triangleInBackground {
+  width: 150vw;
+  height: 200vh;
+  background-color: #f2faff;
+  border-radius: 6.6vw;
+  transform: rotate(-23deg);
+  z-index: -100 !important;
+  top: -40%;
+  left: 30%;
+  position: absolute;
+  box-shadow: 0px 0px 10px rgba(50, 50, 50, 0.1);
+}
